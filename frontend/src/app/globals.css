@@ -1,0 +1,15 @@
+@layer reset, mui;
+
+@layer reset {
+  html {
+    scroll-behavior: smooth;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    min-height: 100dvh;
+    overflow-x: hidden;
+  }
+  ::selection {
+    background: rgba(11, 122, 135, 0.22);
+  }
+}

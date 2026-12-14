@@ -1,0 +1,24 @@
+# backend
+backend/bin/
+backend/data/
+backend/.env
+
+# frontend
+frontend/node_modules/
+frontend/.next/
+frontend/out/
+frontend/.env*.local
+frontend/next-env.d.ts
+*.tsbuildinfo
+
+# misc
+.DS_Store
+Thumbs.db
+
+# only the clinic website belongs in this repository
+/*
+!/.gitignore
+!/README.md
+!/backend/
+!/frontend/
+backend/data/
